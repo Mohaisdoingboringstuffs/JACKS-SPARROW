@@ -1,5 +1,7 @@
 #PARTS LIST :
  1.MOTOR - 3xn20 motors
+ 
  2.MCU - STM32F411CEU6 (Black Pill) 
+ 
  3.MOTORDRIVER - TB6612FNG
  
