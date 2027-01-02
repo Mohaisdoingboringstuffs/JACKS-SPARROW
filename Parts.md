@@ -4,4 +4,5 @@
  2.MCU - STM32F411CEU6 (Black Pill) 
  
  3.MOTORDRIVER - TB6612FNG
- 
+
+ 4.QRE1113 ir sensor -16
